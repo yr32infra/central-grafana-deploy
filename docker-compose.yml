@@ -86,7 +86,7 @@ services:
           memory: 512m
 
   cloudflared:
-    image: cloudflare/cloudflared:2026.12.1-arm64@sha256:18db85fa18153661ad57c8d575ebc984ed7dc312ddcaa371fe779505a7895f3b
+    image: cloudflare/cloudflared:2026.12.2-arm64@sha256:e159df716ebed6bb27ebd57165c16744c034756bd1b28fff63390367bc9197a3
     hostname: cloudflared
     container_name: centralgrafana__cloudflared
     restart: unless-stopped
